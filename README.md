@@ -1,9 +1,11 @@
-## Hi there 👋
+## Hi👋
+<img width="534" height="534" alt="image" src="https://github.com/user-attachments/assets/2c8bf630-0195-4e8b-be02-d874406a7012" />
 
 <!--
 **Eylulipekayd/Eylulipekayd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
+![Uploading image.png…]()
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
